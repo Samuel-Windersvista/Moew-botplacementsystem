@@ -27,3 +27,15 @@ Client/release
 Client/Patches/GameWorldPatch.cs
 Client/Utils/SpawnPointGetter.cs
 *.ala
+
+# --- home-repo cleanup 2026-11 ---
+node_modules/
+build/
+bin/
+obj/
+dist/
+*.zip
+*.7z
+*.msp
+.env*副本2026*
+
